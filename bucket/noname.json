@@ -1,16 +1,16 @@
 {
-    "version": "0.3.0",
-    "description": "A calm, beautiful terminal front end for Claude Code",
+    "version": "0.4.0",
+    "description": "A quiet terminal UI for Claude Code, written in Rust",
     "homepage": "https://github.com/noname-tools/noname",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/noname-tools/noname/releases/download/v0.3.0/noname-x86_64-pc-windows-msvc.zip",
-            "hash": "f152f457c34c9b2be599597bcefcd4c0c359d5778f71580164c8582eaee95fec"
+            "url": "https://github.com/noname-tools/noname/releases/download/v0.4.0/noname-x86_64-pc-windows-msvc.zip",
+            "hash": "0d339f123f6beaa80c4aa19abb683fb6278b209fe2b2be1ccf2fb6f1d41bbe03"
         },
         "arm64": {
-            "url": "https://github.com/noname-tools/noname/releases/download/v0.3.0/noname-aarch64-pc-windows-msvc.zip",
-            "hash": "a62b1fa4d8f36104fffd9cf565d1e0c6630991be1d5b6e2e73b2cb204cf3be6e"
+            "url": "https://github.com/noname-tools/noname/releases/download/v0.4.0/noname-aarch64-pc-windows-msvc.zip",
+            "hash": "a6de8110d7a07ed2ea02a199bd0b59e1b4082d46c2d10b2d0f232195b4e2a48a"
         }
     },
     "bin": "noname.exe",
